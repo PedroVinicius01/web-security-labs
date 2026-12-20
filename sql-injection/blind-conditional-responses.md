@@ -97,7 +97,7 @@ Observação: na versão Community o Intruder é limitado em velocidade, o que t
 
 Montada a senha, fiz login como `administrator`.
 
-Senha do administrator: `________________`
+Senha do administrator: `mg47yldtmml22fgd8bc4`
 
 ## A vulnerabilidade
 
@@ -120,4 +120,3 @@ Com isso, uma aspa dentro do `trackingId` é apenas uma aspa, não encerra a str
 ## Conclusão
 
 Qualquer input vindo do cliente pode ser um ponto de injeção, incluindo cookies e cabeçalhos, não só formulários e parâmetros de URL. Em cenários blind, uma diferença mínima de comportamento é suficiente para extrair dados sensíveis. A mitigação, como na maioria dos casos de SQL injection, é o uso de prepared statements.
-
