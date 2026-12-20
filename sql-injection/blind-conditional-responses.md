@@ -1,6 +1,6 @@
 # Blind SQL injection with conditional responses
 
-! [Blind SQL injection] (Blind-SQL-injection.png)
+![Blind SQL injection](Blind-SQL-injection.png)
 
 - Categoria: SQL Injection (Blind)
 - Dificuldade: Practitioner
@@ -53,9 +53,9 @@ TrackingId=XXXX' AND '1'='2
 
 Isso confirma que o cookie é injetável e que a presença da mensagem funciona como um oráculo de sim/não.
 
-! [Oraculo: Welcome back aparece (AND 1=1)] (AND1=1.png)
+![Oraculo: Welcome back aparece (AND 1=1)](AND1=1.png)
 
-! [Oraculo: Welcome back some (AND 1=2)] (AND1=2.png)
+![Oraculo: Welcome back some (AND 1=2)](AND1=2.png)
 
 ### 3. Confirmar o usuário administrator
 
@@ -95,7 +95,7 @@ Testar 20 posições por 36 caracteres (a-z, 0-9) manualmente daria cerca de 720
 - Posição 2 (letra testada): payload Brute forcer, charset `abcdefghijklmnopqrstuvwxyz0123456789`, tamanho 1
 - Grep - Match: `Welcome back`, para sinalizar as respostas verdadeiras
 
-! [Extracao da senha com o Intruder] (Intruder.png)
+![Extracao da senha com o Intruder](Intruder.png)
 
 As linhas marcadas em "Welcome back" são os acertos. Cada uma relaciona uma posição (Payload 1) a uma letra (Payload 2). Ordenando por posição, obtém-se a senha.
 
