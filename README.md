@@ -1,4 +1,4 @@
-# PortSwigger Web Security Academy — Writeups
+# PortSwigger Web Security Academy | Writeups
 
 Writeups dos laboratórios da [PortSwigger Web Security Academy](https://portswigger.net/web-security) que resolvi durante meus estudos de segurança web.
 
